@@ -1,4 +1,4 @@
-[![build and deploy](https://github.com/Mrchazaaa/sky-p5-sketch/actions/workflows/main.yml/badge.svg)](https://github.com/Mrchazaaa/sky-p5-sketch/actions/workflows/main.yml)
+[![build and deploy](https://github.com/Mrchazaaa/legacy-portfolio-site/actions/workflows/main.yml/badge.svg)](https://github.com/Mrchazaaa/legacy-portfolio-site/actions/workflows/main.yml)
 
 A procedurally generated animated scene originally developed during my university days.
 
